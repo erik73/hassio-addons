@@ -2,7 +2,6 @@
 
 ## ⬆️ Dependency updates
 
-- ⬆️ Update alpine_3_24/nginx to v1.30.8-r1 @[renovate[bot]](https://github.com/apps/renovate) ([#114](https://github.com/erik73/app-roundcube/pull/114))
-- ⬆️ Update alpine_3_25/nginx to v1.30.8-r3 @[renovate[bot]](https://github.com/apps/renovate) ([#115](https://github.com/erik73/app-roundcube/pull/115))
-- ⬆️ Update alpine_3_25/php84-pecl-imagick to v3.8.1-r1 @[renovate[bot]](https://github.com/apps/renovate) ([#116](https://github.com/erik73/app-roundcube/pull/116))
-- ⬆️ Update ghcr.io/erik73/base Docker tag to v7.0.9 @[renovate[bot]](https://github.com/apps/renovate) ([#117](https://github.com/erik73/app-roundcube/pull/117))
+- ⬆️ Update alpine_3_25/nginx to v1.30.9-r0 @[renovate[bot]](https://github.com/apps/renovate) ([#118](https://github.com/erik73/app-roundcube/pull/118))
+- ⬆️ Update ghcr.io/erik73/base Docker tag to v7.0.10 @[renovate[bot]](https://github.com/apps/renovate) ([#119](https://github.com/erik73/app-roundcube/pull/119))
+- ⬆️ Update PHP to v8.4.29-r0 @[renovate[bot]](https://github.com/apps/renovate) ([#120](https://github.com/erik73/app-roundcube/pull/120))
